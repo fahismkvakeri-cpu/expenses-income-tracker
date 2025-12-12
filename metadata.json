@@ -1,0 +1,5 @@
+{
+  "name": "Copy of SmartSpend - AI Expense Tracker",
+  "description": "A privacy-focused, database-free expense tracker powered by Gemini 2.5. Natural language processing turns simple text into structured expense data.",
+  "requestFramePermissions": []
+}
